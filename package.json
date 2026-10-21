@@ -4,7 +4,7 @@
   "description": "Official Model Context Protocol (MCP) Server for EnvoiSMS.ma",
   "main": "dist/index.js",
   "bin": {
-    "envoisms-mcp": "./dist/index.js"
+    "envoisms-mcp": "dist/index.js"
   },
   "type": "module",
   "scripts": {
