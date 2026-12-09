@@ -4,16 +4,16 @@ Official [Model Context Protocol](https://modelcontextprotocol.io) server for [E
 
 ## Install
 
-Run directly from GitHub with `npx` (no separate build step needed — `prepare` builds it automatically):
+Run it with `npx` from npm (no install step):
 
 ```bash
-npx github:n4ouri/envoisms-mcp-server
+npx -y @envoisms/mcp-server
 ```
 
 Or clone and build locally:
 
 ```bash
-git clone https://github.com/n4ouri/envoisms-mcp-server.git
+git clone https://github.com/envoisms/envoisms-mcp-server.git
 cd envoisms-mcp-server
 npm install
 npm run build
@@ -38,7 +38,7 @@ Add to your `claude_desktop_config.json`:
   "mcpServers": {
     "envoisms": {
       "command": "npx",
-      "args": ["-y", "github:n4ouri/envoisms-mcp-server"],
+      "args": ["-y", "@envoisms/mcp-server"],
       "env": {
         "ENVOISMS_API_KEY": "your_api_key_here"
       }
@@ -68,7 +68,7 @@ EnvoiSMS.ma routes messages through direct connections to Morocco's three mobile
 
 - Full API reference: [envoisms.ma/fr/docs](https://envoisms.ma/fr/docs)
 - Pricing & credit packs: [envoisms.ma/fr/tarifs](https://envoisms.ma/fr/tarifs)
-- Other official SDKs: [Node.js](https://github.com/n4ouri/envoisms-node) · [PHP](https://github.com/n4ouri/envoisms-php) · [Python](https://github.com/n4ouri/envoisms-python)
+- Other official SDKs: [Node.js](https://github.com/envoisms/envoisms-node) · [PHP](https://github.com/envoisms/envoisms-php) · [Python](https://github.com/envoisms/envoisms-python)
 
 ## Support
 
