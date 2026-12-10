@@ -1,6 +1,6 @@
 # EnvoiSMS MCP Server
 
-Official [Model Context Protocol](https://modelcontextprotocol.io) server for [EnvoiSMS.ma](https://envoisms.ma) — lets AI agents send SMS, WhatsApp Business messages, and OTP verification codes through direct routes to Morocco's three mobile operators (IAM, Inwi, Orange), with no aggregator hop.
+Official [Model Context Protocol](https://modelcontextprotocol.io) server for [EnvoiSMS.ma](https://envoisms.ma) — lets AI agents send SMS, WhatsApp Business messages, and OTP verification codes through local routes to Morocco's three mobile operators (Maroc Telecom, Orange, inwi).
 
 ## Install
 
@@ -60,9 +60,9 @@ Add to your `claude_desktop_config.json`:
 
 Leave `channel` on `sms` for any ordinary text — it needs no setup and reaches the recipient even when they use WhatsApp. `channel: "whatsapp"` on `send_sms` sends from the account's **own connected WhatsApp Business number**, and free text only reaches a contact who wrote to that number in the last 24 hours; otherwise the API answers `WHATSAPP_NOT_CONNECTED` / `OUT_OF_24H_WINDOW` and charges nothing. "Send a code on WhatsApp" is `send_otp` with `channel: "whatsapp"`.
 
-## Why direct routes matter
+## What it connects to
 
-EnvoiSMS.ma routes messages through direct connections to Morocco's three mobile operators plus the official WhatsApp Cloud API — no aggregator, no gray SIM routes. Measured OTP latency is 2.4–2.8 seconds across IAM, Inwi and Orange, versus 10s+ typical for aggregators routing through Europe. Billing is in MAD, with no EUR/USD conversion surprises.
+EnvoiSMS.ma sends through local routes to Morocco's three mobile operators (Maroc Telecom, Orange, inwi) and through Meta's official WhatsApp Business API. Billing is in Moroccan dirhams (MAD). Delivery rates measured per operator are published every month as open data (CC BY 4.0): [Morocco SMS Benchmark](https://envoisms.ma/en/morocco-sms-benchmark/).
 
 ## Documentation & Pricing
 
